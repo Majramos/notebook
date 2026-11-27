@@ -51,3 +51,14 @@ Using also:
 - [mkdocs-jupyter](https://github.com/danielfrg/mkdocs-jupyter) for support for jupyter notebooks
 - [mkdocs-minify-plugin](https://github.com/byrnereese/mkdocs-minify-plugin)
 - [mkdocs-awesome-pages-plugin](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin)
+
+
+## Contribute
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before you propose a change.
+
+Follow the [Code of Conduct](CODE_OF_CONDUCT.md) in all project communication.
+
+## License
+
+This project uses the [GNU General Public License v3.0](LICENSE).
