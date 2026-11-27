@@ -1,8 +1,11 @@
+---
+draft: false
+date: 2026-11-27
+tags:
+  - Modeling
+---
+
 # Recommendation Systems
-
-??? note "Work in Progress"
-
-    Please note that the notebook you are referring to is currently a work in progress and may continue to be under development for an extended period. This ongoing process ensures that the content remains up-to-date and relevant, reflecting the latest information and research. As such, some sections may be incomplete or subject to change.
 
 ## What are recommendation systems?
 A recommendation engine filters the data using different algorithms and recommends the most relevant items to users. It first captures the past behavior of a customer and based on that, recommends products which the users might be likely to buy.
@@ -46,8 +49,8 @@ When a new product is launched and user action is crucial to determining its val
 ## Collaborative Filtering Model
 
 ```python
-    n_users = ratings.user_id.unique().shape[0]
-    n_items = ratings.movie_id.unique().shape[0]
+n_users = ratings.user_id.unique().shape[0]
+n_items = ratings.movie_id.unique().shape[0]
 
 data_matrix = np.zeros((n_users, n_items))
 for line in ratings.itertuples():
